@@ -1,0 +1,14 @@
+
+torch
+torchvision
+transformers
+pillow
+numpy
+pandas
+matplotlib
+scikit-learn
+scikit-image
+ImageHash
+faiss-cpu
+scipy
+tqdm
